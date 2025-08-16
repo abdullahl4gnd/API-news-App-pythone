@@ -1,0 +1,2 @@
+what is this project about ?
+this app accesses news about particular topics from the web and displays them in a user-friendly format. It allows users to search for news articles based on keywords and sends them by email.
